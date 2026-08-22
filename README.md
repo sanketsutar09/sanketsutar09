@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="profile.jpg" width="180" height="180" style="border-radius: 50%; object-fit: cover; border: 4px solid #6366f1; box-shadow: 0 10px 25px rgba(99, 102, 241, 0.3);" alt="Sanket Sutar" />
 
   # Hi there, I'm Sanket Sutar 👋
   ### **Full-Stack Developer | Data Analyst | Data Science Enthusiast**
