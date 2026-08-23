@@ -73,11 +73,6 @@ I am a passionate **Full-Stack Developer** and **Data Analyst** holding a Master
 
 ## 📈 GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanketsutar09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sanket's GitHub Stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanketsutar09&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" alt="Top Languages" height="170"/>
-</div>
-
 <br />
 
 <div align="center">
