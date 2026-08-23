@@ -67,6 +67,7 @@ I am a passionate **Full-Stack Developer** and **Data Analyst** holding a Master
 | 🌟 **Personal Portfolio** | Angular 20, Tailwind CSS, GitHub Pages | Interactive full-stack developer portfolio showcasing experience, projects & certificates. | [🌐 Live Demo](https://sanketsutar09.github.io/portfolio/) \| [📁 Repo](https://github.com/sanketsutar09/portfolio) |
 | 📊 **Data Analytics Projects** | Python, Power BI, SQL, Pandas | Exploratory Data Analysis, statistical modeling, and interactive dashboards. | [📁 Repositories](https://github.com/sanketsutar09?tab=repositories) |
 | 💻 **MEAN Stack Web Apps** | Angular, Express, Node.js, MongoDB | Scalable web application developments and RESTful API integrations. | [📁 Repositories](https://github.com/sanketsutar09?tab=repositories) |
+| 💻 **Titanic Data Science Pipeline** | Python, Pandas, Numpy, MatplotLib, Seaborn, Scikit-learn | Machine Learning | Data Science | The model trained and tested to predict the survival rate of the passengers. | [📁 Repositories](https://github.com/sanketsutar09?tab=repositories) |
 
 ---
 
